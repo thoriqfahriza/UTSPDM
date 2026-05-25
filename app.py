@@ -87,7 +87,7 @@ st.markdown("""
 # 2. KONFIGURASI API & MODEL
 # ==========================================
 # GANTI DENGAN API KEY TMDB ASLI ANDA
-TMDB_API_KEY = "MASUKKAN_API_KEY_KAMU_DISINI" 
+TMDB_API_KEY = "d2a6b4428c7b46fe9384efd57a1159ca" 
 
 @st.cache_resource
 def load_model():
